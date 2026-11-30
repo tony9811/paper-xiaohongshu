@@ -1,0 +1,4 @@
+pypdf
+fonttools
+pypdfium2
+Pillow
